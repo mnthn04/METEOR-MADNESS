@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Environment & local DB
+.env
+.env.local
+*.sqlite3
+*.db
+*.log
